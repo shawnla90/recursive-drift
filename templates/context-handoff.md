@@ -1,0 +1,50 @@
+# Context Handoff Template
+
+Generate a structured handoff document at the end of a session so the next session can pick up where this one left off.
+
+## When to Use
+
+- End of any session that made meaningful changes
+- Before switching between machines
+- When context window is getting large and a fresh session is needed
+- User says "wrap up", "hand off", or "create a handoff"
+
+## Output Location
+
+Write to: `.claude/context-handoff.md` (or your project's equivalent handoff path).
+
+This file gets checked by every new session at startup.
+
+## Handoff Template
+
+Write the handoff using this exact structure:
+
+```markdown
+# Context Handoff
+> Generated: YYYY-MM-DD HH:MM | Machine: [identifier] | Session: [brief label]
+
+## What Was Done This Session
+[Bullet list of completed work. File paths, not summaries.]
+
+## Current State
+- **Git**: [branch, clean/dirty, last commit hash + message]
+- **Uncommitted changes**: [list or "none"]
+- **Blocked on**: [anything that couldn't be completed and why]
+
+## Next Steps
+[Ordered list of what the next session should pick up. Include file paths and specific instructions.]
+
+## Key Decisions Made
+[Any architectural or approach decisions the next agent needs to know about to avoid re-litigating.]
+
+## Files to Read First
+[Top 3-5 files the next session should read to get oriented, in priority order.]
+```
+
+## Rules
+
+1. **Be specific.** File paths, commit hashes, line numbers. Vague handoffs are useless.
+2. **Don't summarize the whole repo.** Only include what changed THIS session.
+3. **Include blockers.** If something failed or was skipped, say why.
+4. **Keep it under 100 lines.** This is a handoff, not a novel.
+5. **Always run `git status` and `git log -1 --oneline`** before writing the handoff to capture accurate state.

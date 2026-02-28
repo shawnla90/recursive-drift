@@ -1,0 +1,26 @@
+%%{init: {'theme': 'dark', 'themeVariables': {'primaryColor': '#00ff41', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#00cc33', 'lineColor': '#00ff41', 'secondaryColor': '#0a0a0a', 'tertiaryColor': '#0a0a0a', 'background': '#0a0a0a', 'mainBkg': '#0a0a0a', 'nodeBorder': '#00cc33', 'clusterBkg': '#111111', 'titleColor': '#00ff41', 'edgeLabelBackground': '#0a0a0a'}}}%%
+
+graph TD
+    subgraph Agents
+        Nio["Nio\nOps & Infrastructure\n+ Soul File"]
+        Architect["Architect\nSystem Design & Planning\n+ Soul File"]
+        Writer["Writer\nContent, Voice & Blog Drafting\n+ Soul File"]
+    end
+
+    subgraph Shared["Shared Resources"]
+        Voice["Voice DNA\nAnti-Slop Rules | Voice Patterns"]
+        SQLite["Shared SQLite Memory"]
+        Evo["Evolution System"]
+    end
+
+    Nio --> Voice
+    Nio --> SQLite
+    Nio --> Evo
+
+    Architect --> Voice
+    Architect --> SQLite
+    Architect --> Evo
+
+    Writer --> Voice
+    Writer --> SQLite
+    Writer --> Evo

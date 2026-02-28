@@ -1,0 +1,31 @@
+{
+  "_comment_permissions": "allow common development tools without prompting. add or remove patterns to match your workflow.",
+  "permissions": {
+    "allow": [
+      "Bash(npm:*)",
+      "Bash(git:*)",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep"
+    ],
+    "deny": []
+  },
+
+  "_comment_hooks": "hooks run shell commands in response to tool events. this example plays a system sound whenever a file is written or edited, so you get an audible signal that the agent is making changes.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "command": "afplay /System/Library/Sounds/Tink.aiff"
+      }
+    ]
+  },
+
+  "_comment_env": "environment variables injected into the Claude Code session. team mode enables multi-agent coordination. thinking tokens control how much internal reasoning the model does before responding.",
+  "env": {
+    "CLAUDE_CODE_ENABLE_TEAM_MODE": "true",
+    "CLAUDE_CODE_MAX_THINKING_TOKENS": "16000"
+  }
+}
