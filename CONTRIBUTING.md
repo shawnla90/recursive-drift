@@ -20,7 +20,7 @@ contributions that make this system denser are welcome. here's how.
 
 ### examples
 
-use the [example submission](https://github.com/shawntenam/recursive-drift/issues/new?template=example-submission.md) issue template. include:
+use the [example submission](https://github.com/shawnla90/recursive-drift/issues/new?template=example-submission.md) issue template. include:
 
 1. what you built
 2. which parts of the system you used (methodology only? templates? full NioBot?)
