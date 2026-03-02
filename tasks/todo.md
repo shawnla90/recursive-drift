@@ -1,0 +1,53 @@
+# Recursive Drift Launch -- Task Tracker
+
+## Day 0: Sunday, March 1 -- README Restructure + Repo Hygiene
+- [x] Restructure README.md (blockquote, badges, problem statement, TOC, "what you'll learn")
+- [x] Reframe "getting started" as "quick start" with 3 tiers + shell commands
+- [x] Set GitHub topics
+- [x] Create CHANGELOG.md
+- [x] Fix CONTRIBUTING.md GitHub URL (line 23)
+- [x] Create PR template (.github/PULL_REQUEST_TEMPLATE.md)
+- [x] Update repo description via gh api
+- [x] Replace em-dashes with -- throughout README
+- [x] Verify all 16 internal links resolve
+- [x] Commit and push
+
+## Day 1: Monday, March 2 -- Visual Assets + Diagrams
+- [ ] Install @mermaid-js/mermaid-cli
+- [ ] Render all 6 .mmd files to assets/images/ as PNG
+- [ ] Embed rendered images in README with Mermaid source in <details> fallback
+- [ ] Set social preview image on GitHub
+- [ ] Commit and push
+
+## Day 2: Tuesday, March 3 -- Launch Content Drafts
+- [ ] Draft Reddit launch post (r/ClaudeAI primary)
+- [ ] Draft Reddit comment seeds (5-8)
+- [ ] Draft LinkedIn post
+- [ ] Store drafts in GTM OS content system
+
+## Day 3: Wednesday, March 4 -- QA + Final Polish
+- [ ] First-time visitor walkthrough (fresh browser)
+- [ ] Verify all ~30+ internal links
+- [ ] Test 5-minute quick start from fresh directory
+- [ ] Anti-slop pass on all launch content
+- [ ] Karma check + subreddit requirements
+- [ ] Enable GitHub Discussions (Show & Tell + Q&A)
+- [ ] Commit and push
+
+## Day 4: Thursday, March 5 -- Launch Day
+- [ ] 6:00 AM: Post to r/ClaudeAI
+- [ ] 6:00-6:30 AM: Respond to every comment immediately
+- [ ] 6:30 AM: Post to r/ClaudeCode (CLI/build framing)
+- [ ] 7:00 AM: Post to r/ContextEngineering (methodology angle)
+- [ ] 7:30 AM: Post to LinkedIn with banner image
+- [ ] 8:00 AM+: Monitor and respond within 30 min
+- [ ] Optional: Post to HN if Reddit gets 20+ upvotes in first hour
+
+## Verification Checklist
+- [ ] Fresh browser visit shows problem statement + quick start in first scroll
+- [ ] All internal links resolve (no 404s)
+- [ ] Rendered diagrams display as images (not just Mermaid source)
+- [ ] Link preview on Reddit/LinkedIn shows meaningful image + description
+- [ ] 5-minute quick start works from fresh directory
+- [ ] All launch drafts pass anti-slop check (29 patterns)
+- [ ] Reddit karma sufficient for target subreddits
