@@ -22,10 +22,11 @@
 - [ ] Commit and push
 
 ## Day 2: Tuesday, March 3 -- Launch Content Drafts
-- [ ] Draft Reddit launch post (r/ClaudeAI primary)
-- [ ] Draft Reddit comment seeds (5-8)
-- [ ] Draft LinkedIn post
-- [ ] Store drafts in GTM OS content system
+- [x] Draft Reddit launch post -- 3 versions: r/ClaudeAI, r/ClaudeCode, r/ContextEngineering
+- [x] Draft Reddit comment seeds -- 8 seeds covering CLAUDE.md, multi-terminal, anti-slop, agent memory, evolution, soul files, compounding, content pipelines
+- [x] Draft LinkedIn post -- "what I learned" angle with 3 concrete use tiers
+- [x] Pre-write 4 comment hooks for launch post engagement
+- [x] Store all drafts in GTM OS content system (reddit/drafts/, linkedin/drafts/)
 
 ## Day 3: Wednesday, March 4 -- QA + Final Polish
 - [ ] First-time visitor walkthrough (fresh browser)
