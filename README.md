@@ -126,31 +126,42 @@ you can add external model APIs as sub-agents when your architecture requires it
 
 ## the 6 states
 
-```mermaid
-graph LR
-    F((Freefall)) <--> P((Plan))
-    P <--> B((Build))
-    B <--> Br((Break))
-    Br <--> A((Ask))
-    A <--> S((Seed))
-    S <--> F
-    F <--> B
-    F <--> Br
-    F <--> A
-    P <--> Br
-    P <--> A
-    P <--> S
-    B <--> A
-    B <--> S
-    Br <--> S
+![the 6 states of recursive drift](assets/images/state-machine.png)
 
-    style F fill:#0a0a0a,stroke:#00ff41,color:#00ff41
-    style P fill:#0a0a0a,stroke:#00ff41,color:#00ff41
-    style B fill:#0a0a0a,stroke:#00ff41,color:#00ff41
-    style Br fill:#0a0a0a,stroke:#00ff41,color:#00ff41
-    style A fill:#0a0a0a,stroke:#00ff41,color:#00ff41
-    style S fill:#0a0a0a,stroke:#00ff41,color:#00ff41
+<details>
+<summary>view Mermaid source</summary>
+
+```mermaid
+graph TD
+    Freefall((Freefall))
+    Plan((Plan))
+    Build((Build))
+    Break((Break))
+    Ask((Ask))
+    Seed((Seed))
+
+    Freefall <--> Plan
+    Freefall <--> Build
+    Freefall <--> Break
+    Freefall <--> Ask
+    Freefall <--> Seed
+
+    Plan <--> Build
+    Plan <--> Break
+    Plan <--> Ask
+    Plan <--> Seed
+
+    Build <--> Break
+    Build <--> Ask
+    Build <--> Seed
+
+    Break <--> Ask
+    Break <--> Seed
+
+    Ask <--> Seed
 ```
+
+</details>
 
 no fixed order. you enter whichever state the work demands.
 
@@ -187,29 +198,29 @@ Nio is a real NioBot. built by Shawn Tenam using this methodology. Nio runs dail
 
 this isn't a hypothetical. Nio writes a blog post every morning by reading its own previous posts.
 
-```mermaid
-graph LR
-    A[SQLite: past posts] --> B[read previous 3 posts]
-    B --> C[read daily scores]
-    C --> D[check topic overlap]
-    D --> E[layer soul + voice]
-    E --> F[generate via CLI]
-    F --> G[validate anti-slop]
-    G --> H{score >= 80%?}
-    H -->|no| F
-    H -->|yes| I[publish + reindex]
-    I --> A
+![Nio's self-reading feedback loop](assets/images/feedback-loop.png)
 
-    style A fill:#0a0a0a,stroke:#00ff41,color:#00ff41
-    style B fill:#0a0a0a,stroke:#00cc33,color:#00ff41
-    style C fill:#0a0a0a,stroke:#00cc33,color:#00ff41
-    style D fill:#0a0a0a,stroke:#00cc33,color:#00ff41
-    style E fill:#0a0a0a,stroke:#00cc33,color:#00ff41
-    style F fill:#0a0a0a,stroke:#00ff41,color:#ffffff
-    style G fill:#0a0a0a,stroke:#00ff41,color:#ffffff
-    style H fill:#0a0a0a,stroke:#00ff41,color:#ffffff
-    style I fill:#0a0a0a,stroke:#00ff41,color:#00ff41
+<details>
+<summary>view Mermaid source</summary>
+
+```mermaid
+graph TD
+    A["SQLite (Past Posts)"] --> B["Read Previous Posts"]
+    B --> C["Read Daily Scores"]
+    C --> D["Check Topic Overlap"]
+    D --> E["Check Anti-Slop Trends"]
+    E --> F["Layer Soul + Voice"]
+    F --> G["Generate with LLM"]
+    G --> H["Validate Anti-Slop"]
+    H --> I["Auto-Fix Violations"]
+    I --> J{"Score >= 80%?"}
+    J -- No --> G
+    J -- Yes --> K["Log Metadata"]
+    K --> L["Reindex + Commit"]
+    L --> A
 ```
+
+</details>
 
 what Nio does:
 - reads its own past posts from SQLite before writing new ones (avoids repeating themes)
@@ -245,6 +256,8 @@ deep dive: [`niobot/feedback-loop.md`](niobot/feedback-loop.md)
 ## evolution tiers
 
 agents start simple and develop personality over time.
+
+![evolution tiers from Spark to Ascended](assets/images/evolution-tiers.png)
 
 | tier | name | behavior |
 |------|------|----------|

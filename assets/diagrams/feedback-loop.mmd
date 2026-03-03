@@ -1,16 +1,16 @@
 %%{init: {'theme': 'dark', 'themeVariables': {'primaryColor': '#00ff41', 'primaryTextColor': '#ffffff', 'primaryBorderColor': '#00cc33', 'lineColor': '#00ff41', 'secondaryColor': '#0a0a0a', 'tertiaryColor': '#0a0a0a', 'background': '#0a0a0a', 'mainBkg': '#0a0a0a', 'nodeBorder': '#00cc33', 'clusterBkg': '#111111', 'titleColor': '#00ff41', 'edgeLabelBackground': '#0a0a0a'}}}%%
 
 graph TD
-    A["SQLite\n(Past Posts)"] --> B["Read\nPrevious Posts"]
-    B --> C["Read\nDaily Scores"]
-    C --> D["Check\nTopic Overlap"]
-    D --> E["Check\nAnti-Slop Trends"]
-    E --> F["Layer\nSoul + Voice"]
-    F --> G["Generate\nwith LLM"]
-    G --> H["Validate\nAnti-Slop"]
-    H --> I["Auto-Fix\nViolations"]
-    I --> J{"Score\n>= 80%?"}
+    A["SQLite<br/>(Past Posts)"] --> B["Read<br/>Previous Posts"]
+    B --> C["Read<br/>Daily Scores"]
+    C --> D["Check<br/>Topic Overlap"]
+    D --> E["Check<br/>Anti-Slop Trends"]
+    E --> F["Layer<br/>Soul + Voice"]
+    F --> G["Generate<br/>with LLM"]
+    G --> H["Validate<br/>Anti-Slop"]
+    H --> I["Auto-Fix<br/>Violations"]
+    I --> J{"Score<br/>>= 80%?"}
     J -- No --> G
-    J -- Yes --> K["Log\nMetadata"]
-    K --> L["Reindex\n+ Commit"]
+    J -- Yes --> K["Log<br/>Metadata"]
+    K --> L["Reindex<br/>+ Commit"]
     L --> A

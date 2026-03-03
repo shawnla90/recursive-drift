@@ -13,10 +13,12 @@
 - [x] Commit and push
 
 ## Day 1: Monday, March 2 -- Visual Assets + Diagrams
-- [ ] Install @mermaid-js/mermaid-cli
-- [ ] Render all 6 .mmd files to assets/images/ as PNG
-- [ ] Embed rendered images in README with Mermaid source in <details> fallback
-- [ ] Set social preview image on GitHub
+- [x] Install @mermaid-js/mermaid-cli
+- [x] Fix \n -> <br/> in all .mmd source files for proper line breaks
+- [x] Render all 6 .mmd files to assets/images/ as PNG
+- [x] Embed rendered images in README with Mermaid source in <details> fallback
+- [x] Generate social preview banner (1280x640, terminal aesthetic)
+- [ ] Upload social preview via GitHub Settings (manual -- no API endpoint)
 - [ ] Commit and push
 
 ## Day 2: Tuesday, March 3 -- Launch Content Drafts
