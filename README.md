@@ -8,6 +8,8 @@
               the non-linear method for building with AI.
 ```
 
+**[English](README.md)** | [中文](README.zh.md)
+
 > a methodology for building AI agents that develop memory, voice, and personality over time. CLI-first. zero API keys. built for Claude Code.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
